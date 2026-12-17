@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Naver-dic-English",
+  "version": "1.0.0",
+  "description": "Open selected text directly in Naver English Dictionary.",
+  "permissions": ["contextMenus"],
+  "host_permissions": ["https://en.dict.naver.com/*"],
+  "icons": {
+    "16": "images/icon16.png",
+    "32": "images/icon32.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "images/icon16.png",
+      "32": "images/icon32.png"
+    },
+    "default_title": "Naver-dic English"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
